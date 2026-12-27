@@ -200,3 +200,5 @@ tagparser/
 │   └── cli_tests.rs     # Tests for CLI interface
 └── README.md
 ```
+
+Maintained by [Oleg Patsay](https://opatsay.com/) · [opatsay@gmail.com](mailto:opatsay@gmail.com).
