@@ -2,6 +2,19 @@
 
 A lightweight Rust library for parsing HTML tags with powerful filtering capabilities.
 
+Read the heading and the values of the form's options from the [sample HTML file](tests/test_data/rust_page.html).
+
+```bash
+tagparser --file tests/test_data/rust_page.html h1 --content
+# ["Rust Programming Language"]
+tagparser --file tests/test_data/rust_page.html option value --attr-values
+# ["beginner", "intermediate", "advanced"]
+```
+
+![Tagparser reads a heading and form option values from a local HTML file](docs/assets/demo.gif)
+
+To try it, install the CLI with `cargo install --path .` and run the commands from the repository root.
+
 ## Features
 
 - Extract any HTML tags from HTML content
